@@ -1,6 +1,5 @@
-
-> [!WARNING] Coming Soon!
-> This article is not yet completed.
+> [!WARNING]
+> Coming Soon! This article is not yet completed.
 # Reading
 Read from [Book 1](Materials.md#Books):
 - **Chapter 1** by Week 1 Meeting 2

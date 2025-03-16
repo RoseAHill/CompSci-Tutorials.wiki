@@ -1,3 +1,3 @@
 
-> [!WARNING] Coming Soon!
-> This article is not yet completed.
+> [!WARNING]
+> Coming Soon! This article is not yet completed.
